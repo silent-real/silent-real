@@ -1,10 +1,8 @@
 <div align="center">
 
-# Ashley
+# Nova
 
-### Nova · Silent
-
-**Gorilla Tag & Gorilla Tag–copy modder**
+**Gorilla Tag Exploiter & GTag Copy Exploiter**
 
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://novax.lol/d)
 [![Website](https://img.shields.io/badge/Website-novax.lol-1a1a1a?style=for-the-badge&logo=firefox&logoColor=white)](https://novax.lol)
@@ -28,8 +26,8 @@
 |:----------:|:------------------:|
 | C#         | ●●●●● Advanced     |
 | C++        | ●●●○○ Intermediate |
+| Python     | ●●●○○ Familiar     |
 | TypeScript | ●●○○○ Familiar     |
-| Python     | ●●○○○ Familiar     |
 | JavaScript | ●●○○○ Familiar     |
 
 </div>
@@ -43,9 +41,8 @@
 | Project | Description |
 |:-------:|:-----------:|
 | **Arrakis** | One of the best free Gorilla Tag Mod Menus |
-| **Qolossal Cheat Menu V4** | The best paid Cheat Menu for Gorilla Tag copies |
-| **JupiterX** | One of the best free Gorilla Tag copy Mod Menus |
-| **Novax** | One of the most unique Gorilla Tag copy Mod Menus |
+| **Qolossal Cheat Menu** | The best paid Gorilla Tag copy Cheat Menus |
+| **JupiterX** | The best free Gorilla Tag copy Mod Menu |
 
 </div>
 
