@@ -2,7 +2,7 @@
 
 # Nova
 
-**Gorilla Tag Exploiter & Gorilla Tag Copy Exploiter**
+**Gorilla Tag cheat creator**
 
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://novax.lol/d)
 [![Website](https://img.shields.io/badge/Website-novax.lol-1a1a1a?style=for-the-badge&logo=firefox&logoColor=white)](https://novax.lol)
@@ -23,7 +23,7 @@
 
 ## Tools
 
-![Visual Studio 2022](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=vscodium&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
